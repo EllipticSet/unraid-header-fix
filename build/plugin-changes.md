@@ -1,3 +1,7 @@
+###2026.12.13.1900
+- The UNRAID logo tooltip now names the page the logo opens, for example "Go to Dashboard", instead of "Visit Unraid website". The page is the one set in Settings > Management Access > Start Page.
+- Keep the hand cursor over the UNRAID logo in Safari, which switched to the text cursor after a few seconds of hovering.
+
 ###2026.11.06.1800
 - Fit the header and pages to the screen on phones with the Unraid 7.1 to 7.3 header. The server name box was wider than the screen, so iOS Safari zoomed out and left an empty strip on the right.
 

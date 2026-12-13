@@ -15,9 +15,9 @@
 
 </div>
 
-In the Unraid WebGUI, the logo in the header opens unraid.net in a new tab. This plugin changes it to open the WebGUI start page in the same tab, the page selected in **Settings → Management Access → Start Page**.
+In the Unraid WebGUI, the logo in the header opens unraid.net in a new tab. This plugin changes it to open the WebGUI start page in the same tab, the page selected in **Settings → Management Access → Start Page**. Its tooltip names that page, for example "Go to Dashboard", instead of "Visit Unraid website".
 
-The plugin has no settings, runs no background service and makes no network requests. It adds a small script to the WebGUI page that changes only the logo link. On phones with the 7.1 to 7.3 header, it also adds a style rule that keeps the server name box from covering the logo, so the logo can be tapped, and from being wider than the screen.
+The plugin has no settings, runs no background service and makes no network requests. It adds a small script to the WebGUI page that changes only the logo link, its tooltip and, in Safari, its cursor. On phones with the 7.1 to 7.3 header, it also adds a style rule that keeps the server name box from covering the logo, so the logo can be tapped, and from being wider than the screen.
 
 > This project continues the [original plugin by Derek Kaser](https://github.com/dkaser/unraid-header-fix), which reached end of support in October 2026. It is maintained by EllipticSet and is not an official Unraid project.
 
@@ -50,7 +50,7 @@ The plugin keeps the original name (`header-fix`) and version scheme, so it repl
 
 ## Removal
 
-Remove the plugin from **Plugins**. The logo link returns to unraid.net after the page is reloaded.
+Remove the plugin from **Plugins**. The logo link and its tooltip return to unraid.net and "Visit Unraid website" after the page is reloaded.
 
 ## Versioning
 
